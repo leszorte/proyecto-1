@@ -8,13 +8,12 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
-Explain how your project works
+It is expected that from the linear expansion practice, the signal from the resistivity transducer is taken and converted to the reading in degrees Celsius.
 
 ## How to test
 
-Explain how to use your project
+This circuit allows me that with a single input and output, the student can take the experimental reading
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+The transducer that is connected directly to the bar from which the temperature variation will be measured based on resistivity, and a display, is required
